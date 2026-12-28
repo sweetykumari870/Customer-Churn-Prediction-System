@@ -1,0 +1,53 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# ZIP files
+*.zip
+
+# Generated database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw datasets
+data/raw/*
+
+# Local cache
+.cache/
+
+# Generated temporary reports
+customer_churn_report.csv
